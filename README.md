@@ -6,10 +6,10 @@ Discutez directement entre un téléphone et un PC, ou entre deux PC. Sur Window
 
 | Appareil | Téléchargement |
 | --- | --- |
-| Windows x64 · Préversion 3 | [Installer Kynex pour Windows (.msi)](https://github.com/NathanHallouin/kynex-releases/releases/download/v0.1.0-preview.3/Kynex-Windows-x64.msi) |
-| Android 8 ou ultérieur, ARM64 · Préversion 2 | [Installer Kynex pour Android (.apk)](https://github.com/NathanHallouin/kynex-releases/releases/download/v0.1.0-preview.2/Kynex-Android-arm64.apk) |
+| Windows x64 · Préversion 4 | [Installer Kynex pour Windows (.msi)](https://github.com/NathanHallouin/kynex-releases/releases/download/v0.1.0-preview.4/Kynex-Windows-x64.msi) |
+| Android 8 ou ultérieur, ARM64 · Préversion 4 | [Installer Kynex pour Android (.apk)](https://github.com/NathanHallouin/kynex-releases/releases/download/v0.1.0-preview.4/Kynex-Android-arm64.apk) |
 
-[Notes et empreinte Windows](https://github.com/NathanHallouin/kynex-releases/releases/tag/v0.1.0-preview.3) · [Notes et empreinte Android](https://github.com/NathanHallouin/kynex-releases/releases/tag/v0.1.0-preview.2) · [Toutes les versions](https://github.com/NathanHallouin/kynex-releases/releases)
+[Notes et empreinte Windows](https://github.com/NathanHallouin/kynex-releases/releases/tag/v0.1.0-preview.4) · [Notes et empreinte Android](https://github.com/NathanHallouin/kynex-releases/releases/tag/v0.1.0-preview.4) · [Toutes les versions](https://github.com/NathanHallouin/kynex-releases/releases)
 
 **Pour les essais uniquement.** Utilisez un réseau de confiance et des données sans caractère sensible. Windows ne reconnaît pas le certificat de test du MSI. L’APK Android est signé, mais le fonctionnement sur téléphone physique reste à confirmer.
 
@@ -20,10 +20,15 @@ Discutez directement entre un téléphone et un PC, ou entre deux PC. Sur Window
 
 ## Première discussion avec un téléphone
 
-1. Placez les deux appareils sur le même réseau de test. Créez une identité sur chaque appareil et comparez les clés publiques par un autre canal.
-2. Sur Windows, ouvrez les connexions dans **Accueil**, puis choisissez **Ajouter un ami**. Collez la clé publique du téléphone dans le premier champ. Le nom est facultatif. Vérifiez le nom proposé, enregistrez puis créez une invitation dans **Accès**.
-3. Sur Android, choisissez **Relier un PC ou vérifier l’accès**. Saisissez la clé publique du PC, son adresse d’écoute et le code reçu en privé. Le code est valable dix minutes.
-4. Sur Windows, sélectionnez **Discussion → Accueillir** sur un autre port. Sur Android, choisissez **Discuter avec ce PC** et indiquez cette nouvelle adresse. Gardez la discussion au premier plan sur le téléphone.
+**Mettez à jour les deux appareils.** Ouvrez Kynex et créez votre identité si nécessaire.
+
+1. Connectez les deux appareils à la même box, hors Wi-Fi invité. Ouvrez Kynex et créez votre identité si nécessaire.
+2. Sur Windows, choisissez **Accueil → Afficher le QR code**. Gardez ce code privé.
+3. Sur Android, touchez **Scanner le QR du PC**, autorisez la caméra et scannez dans les deux minutes.
+4. Si les six chiffres correspondent, cliquez sur **Oui, discuter** sur le PC dans les 45 secondes. Sinon, refusez.
+5. Vérifiez que les deux appareils indiquent une connexion chiffrée, puis envoyez un message et répondez depuis l’autre appareil.
+
+Gardez Kynex au premier plan sur Android. La discussion est temporaire, sans historique ni accès aux fichiers. Un nouveau scan permet de recommencer. Si le PC est introuvable, vérifiez le réseau local IPv4 et les autorisations de Kynex sur le réseau privé Windows.
 
 ## À propos du dépôt
 
